@@ -1,1 +1,1 @@
-[Here](https://pastebin.com/cqAqvf8K)
+**https://discord.com/api/oauth2/authorize?client_id=784443212362154034&permissions=0&scope=bot**
